@@ -1,0 +1,6 @@
+video_id,title,channel,published_at,views,likes,comments,url
+sample001,Introduction to Artificial Intelligence,Tech Learning,2026-01-10,125000,8200,540,https://www.youtube.com/
+sample002,Python for Beginners Full Course,Code Academy,2026-02-05,98000,7100,430,https://www.youtube.com/
+sample003,Latest Technology Trends,Digital World,2026-03-12,76000,4900,310,https://www.youtube.com/
+sample004,How Machine Learning Works,Tech Learning,2026-04-18,154000,11200,890,https://www.youtube.com/
+sample005,Data Science Roadmap,Code Academy,2026-05-20,68000,5200,275,https://www.youtube.com/
